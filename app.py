@@ -122,7 +122,7 @@ app.layout = html.Div([
         dbc.Row([
             dbc.Col([
                 html.Div([
-                    html.H5("Energy Price Forecast"),
+                    html.H5("Energ Price Forecast"),
                     dcc.Graph(id='price-chart', style={'height': '400px'}),
                     html.Div(id='summary-cards'),
                 ], className='p-3 bg-light rounded')
