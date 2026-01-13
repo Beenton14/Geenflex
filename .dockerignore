@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+*.ipynb
+.git
+.gitignore
+Readme.txt
+
+# กันโฟลเดอร์ข้อมูล/โมเดล (กันทั้งโฟลเดอร์และซับโฟลเดอร์)
+Forecasts/
+Price_models/
+**/Forecasts/**
+**/Price_models/**

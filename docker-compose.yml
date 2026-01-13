@@ -1,0 +1,12 @@
+services:
+  vireo:
+    container_name: vireo
+    build: .
+    image: vireo-app:latest
+    ports:
+      - "8051:8051"
+    volumes:
+      - ./Forecasts:/app/Forecasts
+      - ./Price_models:/app/Price_models
+    command: ["python", "app.py"]
+    restart: unless-stopped
